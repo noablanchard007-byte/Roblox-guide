@@ -119,3 +119,30 @@
 98. Build a Plane
 99. Lumber Tycoon 2
 100. Fisch
+## 🎁 Codes Gratuits
+- Va dans un jeu > bouton Codes / Twitter
+- Colle le code > Redeem / Valider
+- Astuce : les nouveaux codes sortent à chaque mise à jour du jeu
+
+## ⭐ Mon Top Perso
+1. Mon jeu préféré : 
+2. Le plus dur : Tower of Hell
+3. Le plus drôle : Fling Things and People
+4. Le meilleur avec les potes : Doors
+5. Le meilleur pour farmer : Blox Fruits
+
+## 💡 Astuces
+### Blox Fruits
+- Farm les quêtes de ton niveau, pas les boss trop forts
+- Mets tes stats en Melee + Défense au début
+- Garde tes fruits rares, ne les mange pas direct
+
+### Doors
+- Écoute le bruit, si ça crie : cache-toi dans une armoire
+- Ne reste pas trop longtemps caché, tu perds de la vie
+- Ramasse les clés et les piles pour la lampe
+
+### Tower of Hell
+- Ne cours pas partout, saute doucement
+- Regarde les autres joueurs pour copier le chemin
+- Utilise le shift lock pour mieux viser
